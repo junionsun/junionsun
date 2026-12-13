@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="204" viewBox="0 0 1000 204" role="img" aria-label="Selecting two rows exports just their IDs and names.">
+<style>
+text{font:24px ui-monospace,Menlo,Consolas,monospace;fill:#143441}
+.head{font:bold 18px Arial,sans-serif;letter-spacing:2px;fill:#9d4120}
+.dim{fill:#53646b}
+.alt{opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.alt{animation:toggle 8s infinite steps(1)}
+.initial{animation:toggle 8s -4s infinite steps(1)}
+@keyframes toggle{0%{opacity:0}50%{opacity:1}100%{opacity:1}}
+.flow{animation:pass 4s infinite ease-in-out}
+@keyframes pass{0%{opacity:0;transform:translateX(-43px)}20%{opacity:1}50%{opacity:0;transform:translateX(43px)}100%{opacity:0}}
+}
+</style>
+<rect x="1" y="1" width="998" height="202" rx="20" fill="#fbf9f2" stroke="#dcdcd5" stroke-width="2"/>
+<text class="head" x="42" y="42">SELECT ROWS</text>
+<text class="head" x="579" y="42">SELECTION.CSV</text>
+<path d="M413 106H535m-12 -12 12 12 -12 12" fill="none" stroke="#53646b" stroke-width="2.4" stroke-linecap="round"/>
+<circle class="flow" cx="474" cy="106" r="6" fill="#9d4120"/>
+<text class="dim" x="579" y="87">id,name</text>
+<text x="579" y="128">101,Cedar</text>
+<text x="579" y="169" class="initial">103,Maple</text>
+<text x="579" y="169" class="alt">102,Pine</text>
+<circle cx="932" cy="51" r="25" fill="#edf0eb"/>
+<path d="M923 60l18 -18m-17 0h17v17" stroke="#143441" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g transform="translate(42,68)">
+<rect width="24" height="24" rx="6" stroke="#53646b" stroke-width="1.6" fill="none"/>
+<g class="steady"><rect x="-1" y="-1" width="26" height="26" rx="6" fill="#184652"/>
+<path d="M5 12l5 5 9 -11" stroke-width="2.6" stroke="#fffefa" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="54" y="20" class="dim">101</text><text x="153" y="20">Cedar</text></g>
+<g transform="translate(42,109)">
+<rect width="24" height="24" rx="6" stroke="#53646b" stroke-width="1.6" fill="none"/>
+<g class="alt"><rect x="-1" y="-1" width="26" height="26" rx="6" fill="#184652"/>
+<path d="M5 12l5 5 9 -11" stroke-width="2.6" stroke="#fffefa" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="54" y="20" class="dim">102</text><text x="153" y="20">Pine</text></g>
+<g transform="translate(42,150)">
+<rect width="24" height="24" rx="6" stroke="#53646b" stroke-width="1.6" fill="none"/>
+<g class="initial"><rect x="-1" y="-1" width="26" height="26" rx="6" fill="#184652"/>
+<path d="M5 12l5 5 9 -11" stroke-width="2.6" stroke="#fffefa" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="54" y="20" class="dim">103</text><text x="153" y="20">Maple</text></g>
+</svg>
